@@ -1,6 +1,6 @@
 <!-- cspell:ignore absmiddle -->
 
-<h1 align="center">
+<h1 align="center"> 
   <a href="https://docs.autoware.org/main/home/"><img src=".github/assets/banner-autoware.svg" alt="Autoware" width="100%" /></a>
   <br />
   <sub>Open-source software for autonomous driving</sub>
