@@ -23,7 +23,7 @@ jobs:
         id: date
         run: echo "date=$(date -u +'%Y%m%d')" >> "$GITHUB_OUTPUT"
 
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
